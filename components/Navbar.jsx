@@ -190,6 +190,13 @@ function MobileDrawer({ open, onClose, pathname }) {
             <ArrowRight size={14} strokeWidth={3} />
           </Link>
           <Link
+            href="/signup"
+            onClick={onClose}
+            className="flex items-center justify-center gap-2 w-full px-6 py-3.5 border border-black/[0.14] text-[#111111] hover:border-black/40 font-medium text-[15px] rounded-full transition-colors"
+          >
+            Sign up
+          </Link>
+          <Link
             href="/contact"
             onClick={onClose}
             className="flex items-center justify-center gap-2 w-full px-6 py-3.5 border border-black/[0.14] text-[#111111] hover:border-black/40 font-medium text-[15px] rounded-full transition-colors"
@@ -290,6 +297,14 @@ export default function Navbar() {
                 >
                   <CalendarCheck size={15} strokeWidth={1.75} />
                   Book a call
+                </Link>
+
+                <Link
+                  href="/signup"
+                  className="hidden items-center rounded-full px-4 py-2.5 text-[15px] font-medium text-[#111111] transition-colors hover:text-[#0040FF] lg:flex"
+                  style={{ letterSpacing: "-0.01em" }}
+                >
+                  Sign up
                 </Link>
 
                 <Link

@@ -147,9 +147,10 @@ export default function ContactClient() {
               <span className="mt-3 block text-[1.25rem] font-bold tracking-[-0.02em] text-[#111111]">
                 Gwarinpa, Abuja
               </span>
-              <span className="mt-2 block text-[14.5px] text-[#5E5E5E]">
-                6th Avenue. Please arrange a time first.
-              </span>
+              <address className="mt-2 block text-[14.5px] not-italic leading-relaxed text-[#5E5E5E]">
+                BitLayerX Technologies Ltd, 6th Avenue, Gwarinpa, Abuja, FCT
+                900108, Nigeria. Please arrange a time first.
+              </address>
             </div>
           </div>
         </Container>

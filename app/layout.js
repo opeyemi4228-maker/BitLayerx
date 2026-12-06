@@ -176,7 +176,7 @@ export default function RootLayout({ children }) {
                   "@type": "Organization",
                   "@id": "https://bitlayerx.com/#organization",
                   name: "BitLayerX Technologies",
-                  legalName: "BitLayerX Technologies",
+                  legalName: "BitLayerX Technologies Ltd",
                   alternateName: "BitLayerX",
                   // Corporate Affairs Commission number. Google uses company
                   // identifiers to link an entity to its official record, and
@@ -195,12 +195,20 @@ export default function RootLayout({ children }) {
                   },
                   description:
                     "BitLayerX designs and builds the products, brands and systems companies run on, strategy, design, engineering, brand, film and growth, delivered by one team.",
-                  founder: {
-                    "@type": "Person",
-                    name: "Opeyemi T. Ojurongbe",
-                    jobTitle: "Chief Executive Officer",
-                    url: "https://opeyemiojurongbe.com",
-                  },
+                  founder: [
+                    {
+                      "@type": "Person",
+                      name: "Opeyemi T. Ojurongbe",
+                      jobTitle: "Chief Executive Officer",
+                      url: "https://opeyemiojurongbe.com",
+                    },
+                    {
+                      "@type": "Person",
+                      name: "Victory Opogu",
+                      jobTitle: "Co-founder",
+                    },
+                  ],
+                  foundingDate: "2026-09-07",
                   address: {
                     "@type": "PostalAddress",
                     streetAddress: "6th Avenue, Gwarinpa",

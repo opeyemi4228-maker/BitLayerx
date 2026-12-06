@@ -18,7 +18,7 @@ export const metadata = {
   },
 };
 
-const LAST_UPDATED = "15 August 2026";
+const LAST_UPDATED = "6 December 2026";
 
 export default function PrivacyPage() {
   return (
@@ -53,6 +53,14 @@ export default function PrivacyPage() {
             chose to include, company, phone number, budget range, timeline and
             your description of the project. Nothing on our forms is collected
             without you typing it.</p>
+
+            <p><strong>When you create an account.</strong> We ask for your
+            name, email address, company and mobile number, and confirm the
+            number by sending it a one-time code by SMS. The code is sent
+            through our SMS provider, Termii, which receives your number and
+            the message text only to deliver it. We keep only a scrambled
+            fingerprint of the code while it is valid, never the code itself,
+            and we do not use your number for marketing.</p>
 
             <p><strong>When you send a form, we also record where it came
             from.</strong> Your IP address, the country and city your network

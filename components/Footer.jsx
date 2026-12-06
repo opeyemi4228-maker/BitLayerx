@@ -4,7 +4,8 @@ import React from 'react';
 import Link from 'next/link';
 import BrandMark from '@/components/BrandMark';
 import { COMPANY, PRODUCTS } from '@/content/company';
-import { MessageSquare, CalendarCheck, FolderOpen, Building2 } from 'lucide-react';
+import { SITE } from '@/lib/seo';
+import { MessageSquare, CalendarCheck, FolderOpen, Building2, MapPin, Phone, Mail } from 'lucide-react';
 
 // ─── Social ───────────────────────────────────────────────────────────────────
 // Own SVGs, not a third-party icon host. For a design studio, generic icons
@@ -108,6 +109,7 @@ export default function BitLayerxFooterBottom() {
       title: 'Get started',
       links: helpSections.map((h) => ({ label: h.title, href: h.link })).concat([
         { label: 'Start a project', href: '/start-a-project' },
+        { label: 'Create an account', href: '/signup' },
       ]).filter((l) => l.label !== 'About BitLayerX' && l.label !== 'Our Work'),
     },
   ];
@@ -142,6 +144,28 @@ export default function BitLayerxFooterBottom() {
             >
               Start a project
             </Link>
+
+            {/* The registered business address and direct lines, on every
+                page. A visitor, a partner or a regulator should never have to
+                hunt for where the company is and how to reach it. */}
+            <address className="mt-8 space-y-2.5 text-[14.5px] not-italic leading-relaxed text-[#5E5E5E]">
+              <p className="flex gap-2.5">
+                <MapPin size={16} strokeWidth={1.75} className="mt-[3px] shrink-0 text-[#0040FF]" aria-hidden="true" />
+                <span>
+                  <span className="font-medium text-[#111111]">{SITE.legalName} Ltd</span>
+                  <br />
+                  {SITE.address.street}, {SITE.address.city}, {SITE.address.region} {SITE.address.postalCode}, {SITE.address.country}
+                </span>
+              </p>
+              <p className="flex gap-2.5">
+                <Phone size={16} strokeWidth={1.75} className="mt-[3px] shrink-0 text-[#0040FF]" aria-hidden="true" />
+                <a href="tel:+2348025401891" className={linkCls}>+234 802 540 1891</a>
+              </p>
+              <p className="flex gap-2.5">
+                <Mail size={16} strokeWidth={1.75} className="mt-[3px] shrink-0 text-[#0040FF]" aria-hidden="true" />
+                <a href={`mailto:${SITE.email}`} className={linkCls}>{SITE.email}</a>
+              </p>
+            </address>
           </div>
 
           <nav
@@ -174,7 +198,7 @@ export default function BitLayerxFooterBottom() {
         <div className="mt-16 flex flex-col gap-6 border-t border-black/[0.08] pt-8 lg:flex-row lg:items-start lg:justify-between">
           <div className="text-[13.5px] leading-relaxed text-[#5E5E5E]">
             <p className="font-medium text-[#111111]">
-              © {new Date().getFullYear()} BitLayerX Technologies. All rights reserved.
+              © {new Date().getFullYear()} BitLayerX Technologies Ltd. All rights reserved.
             </p>
             {/* A registered company number is one of the few claims on this
                 page a visitor can go and check for themselves, which is

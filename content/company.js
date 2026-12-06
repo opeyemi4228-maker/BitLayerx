@@ -6,6 +6,7 @@
 import OpeyemiPortrait from "../public/images/leadership/opeyemi-ojurongbe.jpg";
 import KehindePortrait from "../public/images/leadership/marketing-director.jpg";
 import LeahPortrait from "../public/images/leadership/analytics-officer.jpg";
+import VictoryPortrait from "../public/images/leadership/victory-opogu.jpg";
 
 /**
  * Company facts shared across the site: the dream, the products, the
@@ -226,6 +227,12 @@ export const LEADERSHIP = [
     role: "CEO, BitLayerX Technologies",
     image: OpeyemiPortrait,
     bio: "Scopes the plan you receive in the first 48 hours and sits on every project, so there is always a name to call.",
+  },
+  {
+    name: "Victory Opogu",
+    role: "Co-founder, BitLayerX Technologies",
+    image: VictoryPortrait,
+    bio: "Co-founded BitLayerX and helps set where it goes next, from the products it builds to the clients and partners it takes on.",
   },
   {
     name: "Leah Omolade",
